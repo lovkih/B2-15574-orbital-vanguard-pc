@@ -1,0 +1,35 @@
+{
+  "schemaVersion": "1.2.0",
+  "project": "B2-15574-orbital-vanguard-pc",
+  "scoringRule": "binary_yes_no_all_required_with_weights_and_anti_shell_guards",
+  "totalWeight": 100,
+  "antiShellGuards": [
+    "核查候选人存在独立无 DOM 的核心模拟模块（参考 starter_template/test/anti_shell.test.mjs），严禁空壳仅写死 window.__GAME_STATE__。",
+    "核查 WebGL 画布量化色彩 >= 8 且真实输入前后动态帧差 > 1%（E2E-04），确保 3D 渲染与物理状态真实联动。",
+    "核查 20 种子平衡脚本下熟练策略与弱策略基线存在显著胜率差（防无敌/锁血/零伤害敌人作弊）。"
+  ],
+  "criteria": [
+    { "id": "VIS-01", "dimension": "visual", "weight": 5, "judgeType": "automated", "requirementRef": "1.1", "check": "1280x720、1024x768、800x600 桌面视口下页面零滚动条溢出且 4 大 HUD 面板包围盒零重叠", "verifiableBy": "e2e_playtest.mjs:E2E-01,E2E-02", "partialCreditNote": "仅 1280x720 通过而小桌面视口重叠扣一半" },
+    { "id": "VIS-02", "dimension": "visual", "weight": 6, "judgeType": "automated+screenshot", "requirementRef": "1.1", "check": "PlayCanvas WebGL 渲染自然陡角软阴影、低调镂空中心双环标记、1:1 比例能量柱（量化色 >= 8 且帧差 > 1%），无长条黑影与大实心圆盘抢画面", "verifiableBy": "e2e_playtest.mjs:E2E-04 & screenshots/02_combat_pulse.png" },
+    { "id": "VIS-03", "dimension": "visual", "weight": 5, "judgeType": "automated+screenshot", "requirementRef": "2.1", "check": "1280x720 截图一眼区分玩家机甲（青蓝双管）、追击无人机（橙红双翼）、远程炮台（紫红双管）、护盾精英（金甲+双环+护盾球），且 Wave 2 精英居中无裁切、距底部武器栏净空 >= 125px、血/盾条不被 HUD 遮挡", "verifiableBy": "e2e_playtest.mjs:E2E-07 & screenshots/02_combat_pulse.png & screenshots/04_wave2_elite.png" },
+    { "id": "VIS-04", "dimension": "visual", "weight": 5, "judgeType": "screenshot", "requirementRef": "3.1", "check": "标题页、战斗 HUD、暂停弹窗、胜利结算与失败结算 5 类界面逐张目检无重叠、无出屏、无文字截断", "verifiableBy": "screenshots/01_title.png, 02_combat_pulse.png, 05_victory_result.png, 06_gameover_result.png, 07_pause_overlay.png" },
+    { "id": "VIS-05", "dimension": "visual", "weight": 5, "judgeType": "screenshot+automated", "requirementRef": "1.2/1.3/3.2", "check": "03_rail_dash.png 经 PNG 像素硬校验确认亮青双环冲刺护盾球与白芯紫晕激光束同框清晰；激光严格裁剪在 44x32 竞技场内不伸出场外（边沿溢出 0 像素）；命中闪白与火花/出生预警反馈清楚", "verifiableBy": "world.test.ts:#27,#28 & e2e_playtest.mjs:E2E-06 & screenshots/03_rail_dash.png" },
+
+    { "id": "FUN-01", "dimension": "functional", "weight": 4, "judgeType": "automated", "requirementRef": "3.1", "check": "点击「开始任务」或按 Enter/Space 从 title 进入 playing（Wave 1 首批 3 敌 + 2 增援 = 5 敌）；P/Esc 与失焦可暂停/恢复并冻结 tick", "verifiableBy": "world.test.ts:#1,#25,#28 & e2e_playtest.mjs:E2E-03" },
+    { "id": "FUN-02", "dimension": "functional", "weight": 6, "judgeType": "automated", "requirementRef": "1.2", "check": "WASD 8 方向归一化移动，严禁穿出 44x32 边界或穿入 r=1.25 能量柱；非冲刺刚体分离；鼠标静止侧移不漂移、Q/E 微调后动鼠标自动恢复锁定", "verifiableBy": "world.test.ts:#2,#3,#4,#21,#25 & e2e_playtest.mjs:E2E-05" },
+    { "id": "FUN-03", "dimension": "functional", "weight": 6, "judgeType": "automated", "requirementRef": "1.3", "check": "1/2/3 与 HUD 点击即时切换三武器（脉冲/5发散弹击退/穿透激光 +22 破盾且贴脸必中）；按钮具备 aria-label/:focus-visible 且点击自动 blur 防 Enter/Space 串扰", "verifiableBy": "world.test.ts:#5..#9,#21 & e2e_playtest.mjs:E2E-06" },
+    { "id": "FUN-04", "dimension": "functional", "weight": 5, "judgeType": "automated", "requirementRef": "1.2", "check": "Space/Shift 触发冲刺，0.22s 无敌帧免疫全部伤害，总冷却 1.8s 自触发起计（结束后剩余约 1.58s）且恢复正常受击", "verifiableBy": "world.test.ts:#11,#12 & e2e_playtest.mjs:E2E-06" },
+    { "id": "FUN-05", "dimension": "functional", "weight": 5, "judgeType": "automated", "requirementRef": "2.1/2.2", "check": "三类敌人行为区分明确（chaser 切向绕柱、turret 3 发扇形弹、shield_elite 护盾+5 发 60° 弹），远程不隔柱盲射，分批增援带地面预警环且普通子弹被掩体阻挡", "verifiableBy": "world.test.ts:#10,#13,#22,#23,#28" },
+    { "id": "FUN-06", "dimension": "functional", "weight": 5, "judgeType": "automated", "requirementRef": "2.2", "check": "护盾精英 100% 掉血包，拾取恢复 +25 HP 不超上限，满血路过不误吞；4.5s 连击窗口最高 3.00x 并放大得分", "verifiableBy": "world.test.ts:#14,#15,#24 & e2e_playtest.mjs:E2E-07" },
+    { "id": "FUN-07a", "dimension": "functional", "weight": 6, "judgeType": "automated+screenshot", "requirementRef": "2.2/3.1", "check": "真实胜利闭环：纯合法键鼠策略清空全部 3 波 22 敌进入 phase==='victory'（wave===3, kills===22），弹出胜利结算面板且重开清零", "verifiableBy": "world.test.ts:#16 & e2e_playtest.mjs:E2E-08 & screenshots/05_victory_result.png" },
+    { "id": "FUN-07b", "dimension": "functional", "weight": 5, "judgeType": "automated+screenshot", "requirementRef": "3.1", "check": "真实失败闭环：真实交火取得击杀与得分（kills>=2, score>=200, elapsedSec>=6s）后承受敌方伤害至 HP===0 进入 phase==='gameover'，弹出失败结算面板且按 R/重开完整清零", "verifiableBy": "world.test.ts:#17,#18 & e2e_playtest.mjs:E2E-09 & screenshots/06_gameover_result.png" },
+
+    { "id": "QNT-01", "dimension": "quantitative", "weight": 5, "judgeType": "automated", "requirementRef": "3.3", "check": "03_reference_solution 的 typecheck 与 build 退出码 0（分包明示 PlayCanvas/应用体积与 gzip），加载遮罩/DPR<=2/按需 preserveDrawingBuffer 落地且离线可玩", "verifiableBy": "build.log & verify.mjs & 03_reference_solution/vite.config.ts" },
+    { "id": "QNT-02", "dimension": "quantitative", "weight": 6, "judgeType": "automated", "requirementRef": "3.3", "check": "03_reference_solution 全部 28 条 Vitest 确定性单测 100% 通过，同种子逐位一致，window.__GAME_STATE__ 深度冻结且与 weapons_waves.json 100% 同步", "verifiableBy": "unit_test.log & world.test.ts:#1..#28" },
+    { "id": "QNT-03", "dimension": "quantitative", "weight": 7, "judgeType": "automated", "requirementRef": "3.3", "check": "官方托管 Chromium（playwright_managed）连续 2 遍执行 e2e_playtest.mjs 均 12/12 通过，记录 SwiftShader FPS/p95 帧时间与轨迹，0 console/page error", "verifiableBy": "e2e_report.json & e2e_playtest.mjs:E2E-01..12" },
+    { "id": "QNT-04", "dimension": "quantitative", "weight": 6, "judgeType": "automated", "requirementRef": "1.1/2.2/3.3", "check": "20 种子可复现平衡模拟（balance_sim.mjs）达标（熟练通关率 70%-90%、胜利均时 45-70s、0 局 Wave 1 暴毙、弱策略基线显著更弱），且 starter_template 独立 build 退出码 0 并附防空壳测试", "verifiableBy": "balance_report.json & build.log & starter_template/test/anti_shell.test.mjs" },
+
+    { "id": "CMP-01", "dimension": "compliance", "weight": 4, "judgeType": "manual", "requirementRef": "权利与合规", "check": "全部源码、配置、SVG、截图与日志为原创或 MIT/Apache-2.0/BSD-3-Clause/ISC 依赖，附精确版本与传递依赖汇总的 ASSETS_LICENSE.md 及覆盖 AI 训练改写的 MIT+CC0 LICENSE", "verifiableBy": "LICENSE & 02_starter_and_assets/ASSETS_LICENSE.md" },
+    { "id": "CMP-02", "dimension": "compliance", "weight": 4, "judgeType": "manual+automated", "requirementRef": "可追溯与复现", "check": "干净副本按 README 一条 node verify.mjs 从零跑通且无残留进程；TRACEABILITY.md、UNIQUENESS.md（0 mismatch）、.gitattributes 及 3 项加分文档数字全仓一致且零敏感路径残留", "verifiableBy": "仓库根目录、01_prompt/、04_verification/ 及敏感词/哈希扫描" }
+  ]
+}

@@ -1,0 +1,1910 @@
+{
+  "ok": true,
+  "url": "http://127.0.0.1:4173/?capture=1",
+  "timestamp": "2026-12-29T01:15:18.608Z",
+  "totalDurationSec": 157.53,
+  "consecutiveRunsRequested": 2,
+  "consecutiveRunsPassed": 2,
+  "environment": {
+    "node": "v26.14.0",
+    "platform": "win32",
+    "viewport": "1280x720",
+    "webglBackend": "swiftshader (CPU software rendering — not native GPU)",
+    "browserSource": "playwright_managed",
+    "browserVersion": "161.0.8219.4"
+  },
+  "summary": {
+    "passed": 12,
+    "total": 12
+  },
+  "fatalError": null,
+  "runs": [
+    {
+      "runIndex": 1,
+      "ok": true,
+      "durationSec": 73.27,
+      "summary": {
+        "passed": 12,
+        "total": 12
+      },
+      "victorySummary": {
+        "phase": "victory",
+        "wave": 3,
+        "kills": 22,
+        "score": 5695,
+        "remainingHp": 63,
+        "elapsedSec": 53.3,
+        "restartClean": true
+      },
+      "gameoverSummary": {
+        "phase": "gameover",
+        "hp": 0,
+        "kills": 3,
+        "score": 325,
+        "maxCombo": 2,
+        "elapsedSec": 17.2,
+        "restartClean": true
+      },
+      "perf": {
+        "engine": "playcanvas",
+        "canvasWidth": 1280,
+        "canvasHeight": 720,
+        "entityCount": 67,
+        "peakEntityCount": 118,
+        "dpr": 1,
+        "preserveDrawingBuffer": true,
+        "avgFps": 19,
+        "minFps": 10,
+        "p95FrameMs": 66.7,
+        "sampleFrames": 240
+      },
+      "fatalError": null,
+      "checks": [
+        {
+          "id": "E2E-01_title_layout_and_freeze",
+          "passed": true,
+          "detail": {
+            "phase": "title",
+            "loadingHidden": true,
+            "engine": "playcanvas",
+            "deepFrozen": true,
+            "viewport": "1280x720",
+            "scroll": "1280x720"
+          }
+        },
+        {
+          "id": "E2E-02_responsive_and_hud_no_overlap",
+          "passed": true,
+          "detail": {
+            "tested": [
+              {
+                "viewport": "1280x720",
+                "scroll": "1280x720",
+                "noOverflow": true,
+                "hudNoOverlap": true,
+                "overlaps": []
+              },
+              {
+                "viewport": "1024x768",
+                "scroll": "1024x768",
+                "noOverflow": true,
+                "hudNoOverlap": true,
+                "overlaps": []
+              },
+              {
+                "viewport": "800x600",
+                "scroll": "800x600",
+                "noOverflow": true,
+                "hudNoOverlap": true,
+                "overlaps": []
+              }
+            ]
+          }
+        },
+        {
+          "id": "E2E-03_start_wave1_and_pause",
+          "passed": true,
+          "detail": {
+            "wave": 1,
+            "activeEnemies": 3,
+            "pendingSpawns": 2,
+            "waveRemaining": 5,
+            "hp": 100,
+            "pausedFrozen": true
+          }
+        },
+        {
+          "id": "E2E-04_webgl_non_solid_and_frame_diff",
+          "passed": true,
+          "detail": {
+            "uniqueQuantizedColors": 67,
+            "frameDiffPct": 30.06,
+            "width": 1280,
+            "height": 720
+          }
+        },
+        {
+          "id": "E2E-05_movement_mouse_and_qe_aim",
+          "passed": true,
+          "detail": {
+            "movedDist": 7.21,
+            "mouseDeltaRad": 3.126,
+            "aimDuringMove": 0,
+            "noFlipWhileMovingRight": true,
+            "aimAfterQE": 0.56,
+            "aimAfterMouseRelock": -2.767,
+            "mouseRelocked": true
+          }
+        },
+        {
+          "id": "E2E-06_weapons_dash_and_focus_guard",
+          "passed": true,
+          "detail": {
+            "weapon2Seen": "scatter",
+            "weapon3Seen": "rail",
+            "dashActive": true,
+            "invulnerable": true,
+            "dashCooldown": 1.65,
+            "muteFocusGuardPassed": true,
+            "railShotVisual": {
+              "beamPurplePixels": 2351,
+              "beamSpanPx": 641,
+              "shieldBrightCyanPixels": 2998,
+              "borderPurpleOverflow": 0,
+              "beamVisibleInShot": true,
+              "shieldVisibleInShot": true,
+              "noBorderOverflow": true
+            }
+          }
+        },
+        {
+          "id": "E2E-07_wave2_elite_and_pickup_visual",
+          "passed": true,
+          "detail": {
+            "sawWave2Elite": true,
+            "capturedEliteShot": true,
+            "sawPickup": true,
+            "eliteShotMeta": {
+              "wave": 2,
+              "playerPos": {
+                "x": -0.43,
+                "z": -1.97
+              },
+              "elitePos": {
+                "x": 0.19,
+                "z": -7.98,
+                "hp": 160,
+                "shield": 105
+              },
+              "eliteFraming": {
+                "found": true,
+                "centeredSafe": true,
+                "barRect": {
+                  "left": 609,
+                  "top": 166,
+                  "right": 685,
+                  "bottom": 186
+                },
+                "weaponDockTop": 638,
+                "topHudBottom": 78,
+                "clearanceAboveWeaponDockPx": 337
+              },
+              "pickupsVisible": 0,
+              "hasPickupInShot": false
+            }
+          }
+        },
+        {
+          "id": "E2E-08_real_victory_and_restart",
+          "passed": true,
+          "detail": {
+            "phase": "victory",
+            "wave": 3,
+            "kills": 22,
+            "score": 5695,
+            "remainingHp": 63,
+            "elapsedSec": 53.3,
+            "restartClean": true
+          }
+        },
+        {
+          "id": "E2E-09_real_gameover_and_restart",
+          "passed": true,
+          "detail": {
+            "phase": "gameover",
+            "hp": 0,
+            "kills": 3,
+            "score": 325,
+            "maxCombo": 2,
+            "elapsedSec": 17.2,
+            "restartClean": true
+          }
+        },
+        {
+          "id": "E2E-10_perf_metrics_recorded",
+          "passed": true,
+          "detail": {
+            "note": "SwiftShader CPU software rendering (not native GPU)",
+            "avgFps": 19,
+            "minFps": 10,
+            "p95FrameMs": 66.7,
+            "sampleFrames": 240,
+            "peakEntityCount": 118,
+            "dpr": 1,
+            "preserveDrawingBuffer": true
+          }
+        },
+        {
+          "id": "E2E-11_trajectory_recorded",
+          "passed": true,
+          "detail": {
+            "sampleCount": 60
+          }
+        },
+        {
+          "id": "E2E-12_zero_runtime_errors",
+          "passed": true,
+          "detail": {
+            "consoleErrors": [],
+            "pageErrors": []
+          }
+        }
+      ]
+    },
+    {
+      "runIndex": 2,
+      "ok": true,
+      "durationSec": 82.91,
+      "summary": {
+        "passed": 12,
+        "total": 12
+      },
+      "victorySummary": {
+        "phase": "victory",
+        "wave": 3,
+        "kills": 22,
+        "score": 5755,
+        "remainingHp": 17,
+        "elapsedSec": 51.27,
+        "restartClean": true
+      },
+      "gameoverSummary": {
+        "phase": "gameover",
+        "hp": 0,
+        "kills": 3,
+        "score": 325,
+        "maxCombo": 2,
+        "elapsedSec": 27.57,
+        "restartClean": true
+      },
+      "perf": {
+        "engine": "playcanvas",
+        "canvasWidth": 1280,
+        "canvasHeight": 720,
+        "entityCount": 79,
+        "peakEntityCount": 95,
+        "dpr": 1,
+        "preserveDrawingBuffer": true,
+        "avgFps": 19.4,
+        "minFps": 15,
+        "p95FrameMs": 66.7,
+        "sampleFrames": 240
+      },
+      "fatalError": null,
+      "checks": [
+        {
+          "id": "E2E-01_title_layout_and_freeze",
+          "passed": true,
+          "detail": {
+            "phase": "title",
+            "loadingHidden": true,
+            "engine": "playcanvas",
+            "deepFrozen": true,
+            "viewport": "1280x720",
+            "scroll": "1280x720"
+          }
+        },
+        {
+          "id": "E2E-02_responsive_and_hud_no_overlap",
+          "passed": true,
+          "detail": {
+            "tested": [
+              {
+                "viewport": "1280x720",
+                "scroll": "1280x720",
+                "noOverflow": true,
+                "hudNoOverlap": true,
+                "overlaps": []
+              },
+              {
+                "viewport": "1024x768",
+                "scroll": "1024x768",
+                "noOverflow": true,
+                "hudNoOverlap": true,
+                "overlaps": []
+              },
+              {
+                "viewport": "800x600",
+                "scroll": "800x600",
+                "noOverflow": true,
+                "hudNoOverlap": true,
+                "overlaps": []
+              }
+            ]
+          }
+        },
+        {
+          "id": "E2E-03_start_wave1_and_pause",
+          "passed": true,
+          "detail": {
+            "wave": 1,
+            "activeEnemies": 3,
+            "pendingSpawns": 2,
+            "waveRemaining": 5,
+            "hp": 100,
+            "pausedFrozen": true
+          }
+        },
+        {
+          "id": "E2E-04_webgl_non_solid_and_frame_diff",
+          "passed": true,
+          "detail": {
+            "uniqueQuantizedColors": 69,
+            "frameDiffPct": 29.61,
+            "width": 1280,
+            "height": 720
+          }
+        },
+        {
+          "id": "E2E-05_movement_mouse_and_qe_aim",
+          "passed": true,
+          "detail": {
+            "movedDist": 10.12,
+            "mouseDeltaRad": 3.103,
+            "aimDuringMove": 0,
+            "noFlipWhileMovingRight": true,
+            "aimAfterQE": 0.607,
+            "aimAfterMouseRelock": -2.797,
+            "mouseRelocked": true
+          }
+        },
+        {
+          "id": "E2E-06_weapons_dash_and_focus_guard",
+          "passed": true,
+          "detail": {
+            "weapon2Seen": "scatter",
+            "weapon3Seen": "rail",
+            "dashActive": true,
+            "invulnerable": true,
+            "dashCooldown": 1.67,
+            "muteFocusGuardPassed": true,
+            "railShotVisual": {
+              "beamPurplePixels": 2068,
+              "beamSpanPx": 600,
+              "shieldBrightCyanPixels": 2998,
+              "borderPurpleOverflow": 0,
+              "beamVisibleInShot": true,
+              "shieldVisibleInShot": true,
+              "noBorderOverflow": true
+            }
+          }
+        },
+        {
+          "id": "E2E-07_wave2_elite_and_pickup_visual",
+          "passed": true,
+          "detail": {
+            "sawWave2Elite": true,
+            "capturedEliteShot": true,
+            "sawPickup": true,
+            "eliteShotMeta": {
+              "wave": 2,
+              "playerPos": {
+                "x": 0.38,
+                "z": 0.39
+              },
+              "elitePos": {
+                "x": 0.05,
+                "z": -7.88,
+                "hp": 160,
+                "shield": 105
+              },
+              "eliteFraming": {
+                "found": true,
+                "centeredSafe": true,
+                "barRect": {
+                  "left": 607,
+                  "top": 153,
+                  "right": 683,
+                  "bottom": 173
+                },
+                "weaponDockTop": 638,
+                "topHudBottom": 78,
+                "clearanceAboveWeaponDockPx": 350
+              },
+              "pickupsVisible": 0,
+              "hasPickupInShot": false
+            }
+          }
+        },
+        {
+          "id": "E2E-08_real_victory_and_restart",
+          "passed": true,
+          "detail": {
+            "phase": "victory",
+            "wave": 3,
+            "kills": 22,
+            "score": 5755,
+            "remainingHp": 17,
+            "elapsedSec": 51.27,
+            "restartClean": true
+          }
+        },
+        {
+          "id": "E2E-09_real_gameover_and_restart",
+          "passed": true,
+          "detail": {
+            "phase": "gameover",
+            "hp": 0,
+            "kills": 3,
+            "score": 325,
+            "maxCombo": 2,
+            "elapsedSec": 27.57,
+            "restartClean": true
+          }
+        },
+        {
+          "id": "E2E-10_perf_metrics_recorded",
+          "passed": true,
+          "detail": {
+            "note": "SwiftShader CPU software rendering (not native GPU)",
+            "avgFps": 19.4,
+            "minFps": 15,
+            "p95FrameMs": 66.7,
+            "sampleFrames": 240,
+            "peakEntityCount": 95,
+            "dpr": 1,
+            "preserveDrawingBuffer": true
+          }
+        },
+        {
+          "id": "E2E-11_trajectory_recorded",
+          "passed": true,
+          "detail": {
+            "sampleCount": 57
+          }
+        },
+        {
+          "id": "E2E-12_zero_runtime_errors",
+          "passed": true,
+          "detail": {
+            "consoleErrors": [],
+            "pageErrors": []
+          }
+        }
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "id": "E2E-01_title_layout_and_freeze",
+      "passed": true,
+      "detail": {
+        "phase": "title",
+        "loadingHidden": true,
+        "engine": "playcanvas",
+        "deepFrozen": true,
+        "viewport": "1280x720",
+        "scroll": "1280x720"
+      }
+    },
+    {
+      "id": "E2E-02_responsive_and_hud_no_overlap",
+      "passed": true,
+      "detail": {
+        "tested": [
+          {
+            "viewport": "1280x720",
+            "scroll": "1280x720",
+            "noOverflow": true,
+            "hudNoOverlap": true,
+            "overlaps": []
+          },
+          {
+            "viewport": "1024x768",
+            "scroll": "1024x768",
+            "noOverflow": true,
+            "hudNoOverlap": true,
+            "overlaps": []
+          },
+          {
+            "viewport": "800x600",
+            "scroll": "800x600",
+            "noOverflow": true,
+            "hudNoOverlap": true,
+            "overlaps": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "E2E-03_start_wave1_and_pause",
+      "passed": true,
+      "detail": {
+        "wave": 1,
+        "activeEnemies": 3,
+        "pendingSpawns": 2,
+        "waveRemaining": 5,
+        "hp": 100,
+        "pausedFrozen": true
+      }
+    },
+    {
+      "id": "E2E-04_webgl_non_solid_and_frame_diff",
+      "passed": true,
+      "detail": {
+        "uniqueQuantizedColors": 69,
+        "frameDiffPct": 29.61,
+        "width": 1280,
+        "height": 720
+      }
+    },
+    {
+      "id": "E2E-05_movement_mouse_and_qe_aim",
+      "passed": true,
+      "detail": {
+        "movedDist": 10.12,
+        "mouseDeltaRad": 3.103,
+        "aimDuringMove": 0,
+        "noFlipWhileMovingRight": true,
+        "aimAfterQE": 0.607,
+        "aimAfterMouseRelock": -2.797,
+        "mouseRelocked": true
+      }
+    },
+    {
+      "id": "E2E-06_weapons_dash_and_focus_guard",
+      "passed": true,
+      "detail": {
+        "weapon2Seen": "scatter",
+        "weapon3Seen": "rail",
+        "dashActive": true,
+        "invulnerable": true,
+        "dashCooldown": 1.67,
+        "muteFocusGuardPassed": true,
+        "railShotVisual": {
+          "beamPurplePixels": 2068,
+          "beamSpanPx": 600,
+          "shieldBrightCyanPixels": 2998,
+          "borderPurpleOverflow": 0,
+          "beamVisibleInShot": true,
+          "shieldVisibleInShot": true,
+          "noBorderOverflow": true
+        }
+      }
+    },
+    {
+      "id": "E2E-07_wave2_elite_and_pickup_visual",
+      "passed": true,
+      "detail": {
+        "sawWave2Elite": true,
+        "capturedEliteShot": true,
+        "sawPickup": true,
+        "eliteShotMeta": {
+          "wave": 2,
+          "playerPos": {
+            "x": 0.38,
+            "z": 0.39
+          },
+          "elitePos": {
+            "x": 0.05,
+            "z": -7.88,
+            "hp": 160,
+            "shield": 105
+          },
+          "eliteFraming": {
+            "found": true,
+            "centeredSafe": true,
+            "barRect": {
+              "left": 607,
+              "top": 153,
+              "right": 683,
+              "bottom": 173
+            },
+            "weaponDockTop": 638,
+            "topHudBottom": 78,
+            "clearanceAboveWeaponDockPx": 350
+          },
+          "pickupsVisible": 0,
+          "hasPickupInShot": false
+        }
+      }
+    },
+    {
+      "id": "E2E-08_real_victory_and_restart",
+      "passed": true,
+      "detail": {
+        "phase": "victory",
+        "wave": 3,
+        "kills": 22,
+        "score": 5755,
+        "remainingHp": 17,
+        "elapsedSec": 51.27,
+        "restartClean": true
+      }
+    },
+    {
+      "id": "E2E-09_real_gameover_and_restart",
+      "passed": true,
+      "detail": {
+        "phase": "gameover",
+        "hp": 0,
+        "kills": 3,
+        "score": 325,
+        "maxCombo": 2,
+        "elapsedSec": 27.57,
+        "restartClean": true
+      }
+    },
+    {
+      "id": "E2E-10_perf_metrics_recorded",
+      "passed": true,
+      "detail": {
+        "note": "SwiftShader CPU software rendering (not native GPU)",
+        "avgFps": 19.4,
+        "minFps": 15,
+        "p95FrameMs": 66.7,
+        "sampleFrames": 240,
+        "peakEntityCount": 95,
+        "dpr": 1,
+        "preserveDrawingBuffer": true
+      }
+    },
+    {
+      "id": "E2E-11_trajectory_recorded",
+      "passed": true,
+      "detail": {
+        "sampleCount": 57
+      }
+    },
+    {
+      "id": "E2E-12_zero_runtime_errors",
+      "passed": true,
+      "detail": {
+        "consoleErrors": [],
+        "pageErrors": []
+      }
+    }
+  ],
+  "trajectory": [
+    {
+      "step": "title",
+      "tick": 0,
+      "elapsedSec": 0,
+      "phase": "title",
+      "wave": 1,
+      "waveRemaining": 0,
+      "player": {
+        "x": 0,
+        "z": 0,
+        "hp": 100,
+        "weaponId": "pulse"
+      },
+      "score": 0,
+      "kills": 0,
+      "combo": 0,
+      "activeEnemies": 0,
+      "pendingSpawns": 0,
+      "pickups": 0
+    },
+    {
+      "step": "wave1_start",
+      "tick": 10,
+      "elapsedSec": 0.17,
+      "phase": "playing",
+      "wave": 1,
+      "waveRemaining": 5,
+      "player": {
+        "x": 0,
+        "z": 0,
+        "hp": 100,
+        "weaponId": "pulse"
+      },
+      "score": 0,
+      "kills": 0,
+      "combo": 0,
+      "activeEnemies": 3,
+      "pendingSpawns": 2,
+      "pickups": 0
+    },
+    {
+      "step": "after_mouse_qe_move",
+      "tick": 160,
+      "elapsedSec": 2.67,
+      "phase": "playing",
+      "wave": 1,
+      "waveRemaining": 5,
+      "player": {
+        "x": 10.12,
+        "z": 0,
+        "hp": 100,
+        "weaponId": "pulse"
+      },
+      "score": 0,
+      "kills": 0,
+      "combo": 0,
+      "activeEnemies": 3,
+      "pendingSpawns": 2,
+      "pickups": 0
+    },
+    {
+      "step": "rail_and_dash",
+      "tick": 214,
+      "elapsedSec": 3.57,
+      "phase": "playing",
+      "wave": 1,
+      "waveRemaining": 5,
+      "player": {
+        "x": 6.52,
+        "z": 0,
+        "hp": 70,
+        "weaponId": "rail"
+      },
+      "score": 0,
+      "kills": 0,
+      "combo": 0,
+      "activeEnemies": 3,
+      "pendingSpawns": 2,
+      "pickups": 0
+    },
+    {
+      "step": "combat_step_0",
+      "tick": 236,
+      "elapsedSec": 3.93,
+      "phase": "playing",
+      "wave": 1,
+      "waveRemaining": 5,
+      "player": {
+        "x": 2.37,
+        "z": 0,
+        "hp": 54,
+        "weaponId": "rail"
+      },
+      "score": 0,
+      "kills": 0,
+      "combo": 0,
+      "activeEnemies": 3,
+      "pendingSpawns": 2,
+      "pickups": 0
+    },
+    {
+      "step": "combat_step_25",
+      "tick": 299,
+      "elapsedSec": 4.98,
+      "phase": "playing",
+      "wave": 1,
+      "waveRemaining": 5,
+      "player": {
+        "x": -4.46,
+        "z": 4.23,
+        "hp": 54,
+        "weaponId": "pulse"
+      },
+      "score": 0,
+      "kills": 0,
+      "combo": 0,
+      "activeEnemies": 3,
+      "pendingSpawns": 2,
+      "pickups": 0
+    },
+    {
+      "step": "combat_step_50",
+      "tick": 362,
+      "elapsedSec": 6.03,
+      "phase": "playing",
+      "wave": 1,
+      "waveRemaining": 3,
+      "player": {
+        "x": -11.29,
+        "z": 4.12,
+        "hp": 54,
+        "weaponId": "pulse"
+      },
+      "score": 225,
+      "kills": 2,
+      "combo": 2,
+      "activeEnemies": 1,
+      "pendingSpawns": 2,
+      "pickups": 0
+    },
+    {
+      "step": "combat_step_75",
+      "tick": 422,
+      "elapsedSec": 7.03,
+      "phase": "playing",
+      "wave": 1,
+      "waveRemaining": 2,
+      "player": {
+        "x": -16.98,
+        "z": 5.69,
+        "hp": 54,
+        "weaponId": "pulse"
+      },
+      "score": 495,
+      "kills": 3,
+      "combo": 3,
+      "activeEnemies": 0,
+      "pendingSpawns": 2,
+      "pickups": 1
+    },
+    {
+      "step": "combat_step_100",
+      "tick": 483,
+      "elapsedSec": 8.05,
+      "phase": "playing",
+      "wave": 1,
+      "waveRemaining": 2,
+      "player": {
+        "x": -10.37,
+        "z": -0.92,
+        "hp": 54,
+        "weaponId": "pulse"
+      },
+      "score": 495,
+      "kills": 3,
+      "combo": 3,
+      "activeEnemies": 0,
+      "pendingSpawns": 2,
+      "pickups": 1
+    },
+    {
+      "step": "combat_step_125",
+      "tick": 545,
+      "elapsedSec": 9.08,
+      "phase": "playing",
+      "wave": 1,
+      "waveRemaining": 2,
+      "player": {
+        "x": -3.65,
+        "z": -5.26,
+        "hp": 79,
+        "weaponId": "pulse"
+      },
+      "score": 495,
+      "kills": 3,
+      "combo": 3,
+      "activeEnemies": 0,
+      "pendingSpawns": 2,
+      "pickups": 0
+    },
+    {
+      "step": "combat_step_150",
+      "tick": 606,
+      "elapsedSec": 10.1,
+      "phase": "playing",
+      "wave": 1,
+      "waveRemaining": 2,
+      "player": {
+        "x": -1.15,
+        "z": -0.77,
+        "hp": 79,
+        "weaponId": "pulse"
+      },
+      "score": 495,
+      "kills": 3,
+      "combo": 3,
+      "activeEnemies": 2,
+      "pendingSpawns": 0,
+      "pickups": 0
+    },
+    {
+      "step": "combat_step_175",
+      "tick": 667,
+      "elapsedSec": 11.12,
+      "phase": "playing",
+      "wave": 1,
+      "waveRemaining": 2,
+      "player": {
+        "x": 0.47,
+        "z": -0.44,
+        "hp": 79,
+        "weaponId": "pulse"
+      },
+      "score": 495,
+      "kills": 3,
+      "combo": 0,
+      "activeEnemies": 2,
+      "pendingSpawns": 0,
+      "pickups": 0
+    },
+    {
+      "step": "combat_step_200",
+      "tick": 727,
+      "elapsedSec": 12.12,
+      "phase": "playing",
+      "wave": 1,
+      "waveRemaining": 1,
+      "player": {
+        "x": 5.46,
+        "z": -1.98,
+        "hp": 79,
+        "weaponId": "pulse"
+      },
+      "score": 595,
+      "kills": 4,
+      "combo": 1,
+      "activeEnemies": 1,
+      "pendingSpawns": 0,
+      "pickups": 0
+    },
+    {
+      "step": "combat_step_225",
+      "tick": 789,
+      "elapsedSec": 13.15,
+      "phase": "playing",
+      "wave": 1,
+      "waveRemaining": 0,
+      "player": {
+        "x": 0.25,
+        "z": -0.6,
+        "hp": 79,
+        "weaponId": "pulse"
+      },
+      "score": 720,
+      "kills": 5,
+      "combo": 2,
+      "activeEnemies": 0,
+      "pendingSpawns": 0,
+      "pickups": 0
+    },
+    {
+      "step": "combat_step_250",
+      "tick": 848,
+      "elapsedSec": 14.13,
+      "phase": "playing",
+      "wave": 1,
+      "waveRemaining": 0,
+      "player": {
+        "x": 0.25,
+        "z": -0.6,
+        "hp": 79,
+        "weaponId": "pulse"
+      },
+      "score": 720,
+      "kills": 5,
+      "combo": 2,
+      "activeEnemies": 0,
+      "pendingSpawns": 0,
+      "pickups": 0
+    },
+    {
+      "step": "wave2_start",
+      "tick": 856,
+      "elapsedSec": 14.27,
+      "phase": "playing",
+      "wave": 2,
+      "waveRemaining": 7,
+      "player": {
+        "x": 0.25,
+        "z": -0.6,
+        "hp": 79,
+        "weaponId": "pulse"
+      },
+      "score": 720,
+      "kills": 5,
+      "combo": 2,
+      "activeEnemies": 3,
+      "pendingSpawns": 4,
+      "pickups": 0
+    },
+    {
+      "step": "combat_step_275",
+      "tick": 910,
+      "elapsedSec": 15.17,
+      "phase": "playing",
+      "wave": 2,
+      "waveRemaining": 7,
+      "player": {
+        "x": 6.1,
+        "z": 3.3,
+        "hp": 79,
+        "weaponId": "pulse"
+      },
+      "score": 720,
+      "kills": 5,
+      "combo": 2,
+      "activeEnemies": 3,
+      "pendingSpawns": 4,
+      "pickups": 0
+    },
+    {
+      "step": "combat_step_300",
+      "tick": 972,
+      "elapsedSec": 16.2,
+      "phase": "playing",
+      "wave": 2,
+      "waveRemaining": 6,
+      "player": {
+        "x": 7.86,
+        "z": 0.61,
+        "hp": 79,
+        "weaponId": "pulse"
+      },
+      "score": 870,
+      "kills": 6,
+      "combo": 3,
+      "activeEnemies": 2,
+      "pendingSpawns": 4,
+      "pickups": 0
+    },
+    {
+      "step": "combat_step_325",
+      "tick": 1032,
+      "elapsedSec": 17.2,
+      "phase": "playing",
+      "wave": 2,
+      "waveRemaining": 5,
+      "player": {
+        "x": 9.92,
+        "z": 3.95,
+        "hp": 79,
+        "weaponId": "pulse"
+      },
+      "score": 1045,
+      "kills": 7,
+      "combo": 4,
+      "activeEnemies": 1,
+      "pendingSpawns": 4,
+      "pickups": 0
+    },
+    {
+      "step": "combat_step_350",
+      "tick": 1094,
+      "elapsedSec": 18.23,
+      "phase": "playing",
+      "wave": 2,
+      "waveRemaining": 4,
+      "player": {
+        "x": 12.54,
+        "z": 7.69,
+        "hp": 79,
+        "weaponId": "pulse"
+      },
+      "score": 1405,
+      "kills": 8,
+      "combo": 5,
+      "activeEnemies": 0,
+      "pendingSpawns": 4,
+      "pickups": 0
+    },
+    {
+      "step": "combat_step_375",
+      "tick": 1156,
+      "elapsedSec": 19.27,
+      "phase": "playing",
+      "wave": 2,
+      "waveRemaining": 4,
+      "player": {
+        "x": 7.77,
+        "z": 1.8,
+        "hp": 79,
+        "weaponId": "pulse"
+      },
+      "score": 1405,
+      "kills": 8,
+      "combo": 5,
+      "activeEnemies": 0,
+      "pendingSpawns": 4,
+      "pickups": 0
+    },
+    {
+      "step": "combat_step_400",
+      "tick": 1218,
+      "elapsedSec": 20.3,
+      "phase": "playing",
+      "wave": 2,
+      "waveRemaining": 4,
+      "player": {
+        "x": 0.38,
+        "z": 0.39,
+        "hp": 79,
+        "weaponId": "pulse"
+      },
+      "score": 1405,
+      "kills": 8,
+      "combo": 5,
+      "activeEnemies": 0,
+      "pendingSpawns": 4,
+      "pickups": 0
+    },
+    {
+      "step": "combat_step_425",
+      "tick": 1278,
+      "elapsedSec": 21.3,
+      "phase": "playing",
+      "wave": 2,
+      "waveRemaining": 4,
+      "player": {
+        "x": 0.38,
+        "z": 0.39,
+        "hp": 79,
+        "weaponId": "pulse"
+      },
+      "score": 1405,
+      "kills": 8,
+      "combo": 5,
+      "activeEnemies": 0,
+      "pendingSpawns": 4,
+      "pickups": 0
+    },
+    {
+      "step": "wave2_elite_shot",
+      "tick": 1303,
+      "elapsedSec": 21.72,
+      "phase": "playing",
+      "wave": 2,
+      "waveRemaining": 4,
+      "player": {
+        "x": 0.38,
+        "z": 0.39,
+        "hp": 79,
+        "weaponId": "pulse"
+      },
+      "score": 1405,
+      "kills": 8,
+      "combo": 5,
+      "activeEnemies": 2,
+      "pendingSpawns": 2,
+      "pickups": 0
+    },
+    {
+      "step": "combat_step_450",
+      "tick": 1359,
+      "elapsedSec": 22.65,
+      "phase": "playing",
+      "wave": 2,
+      "waveRemaining": 4,
+      "player": {
+        "x": 5.43,
+        "z": -2.21,
+        "hp": 79,
+        "weaponId": "rail"
+      },
+      "score": 1405,
+      "kills": 8,
+      "combo": 0,
+      "activeEnemies": 2,
+      "pendingSpawns": 2,
+      "pickups": 0
+    },
+    {
+      "step": "combat_step_475",
+      "tick": 1418,
+      "elapsedSec": 23.63,
+      "phase": "playing",
+      "wave": 2,
+      "waveRemaining": 4,
+      "player": {
+        "x": 14.27,
+        "z": 4.67,
+        "hp": 79,
+        "weaponId": "pulse"
+      },
+      "score": 1405,
+      "kills": 8,
+      "combo": 0,
+      "activeEnemies": 2,
+      "pendingSpawns": 2,
+      "pickups": 0
+    },
+    {
+      "step": "combat_step_500",
+      "tick": 1481,
+      "elapsedSec": 24.68,
+      "phase": "playing",
+      "wave": 2,
+      "waveRemaining": 4,
+      "player": {
+        "x": 14.66,
+        "z": 8.58,
+        "hp": 79,
+        "weaponId": "pulse"
+      },
+      "score": 1405,
+      "kills": 8,
+      "combo": 0,
+      "activeEnemies": 2,
+      "pendingSpawns": 2,
+      "pickups": 0
+    },
+    {
+      "step": "combat_step_525",
+      "tick": 1541,
+      "elapsedSec": 25.68,
+      "phase": "playing",
+      "wave": 2,
+      "waveRemaining": 3,
+      "player": {
+        "x": 10.56,
+        "z": 11.9,
+        "hp": 79,
+        "weaponId": "pulse"
+      },
+      "score": 1505,
+      "kills": 9,
+      "combo": 1,
+      "activeEnemies": 3,
+      "pendingSpawns": 0,
+      "pickups": 0
+    },
+    {
+      "step": "combat_step_550",
+      "tick": 1602,
+      "elapsedSec": 26.7,
+      "phase": "playing",
+      "wave": 2,
+      "waveRemaining": 3,
+      "player": {
+        "x": 5.57,
+        "z": 10.01,
+        "hp": 79,
+        "weaponId": "pulse"
+      },
+      "score": 1505,
+      "kills": 9,
+      "combo": 1,
+      "activeEnemies": 3,
+      "pendingSpawns": 0,
+      "pickups": 0
+    },
+    {
+      "step": "combat_step_575",
+      "tick": 1663,
+      "elapsedSec": 27.72,
+      "phase": "playing",
+      "wave": 2,
+      "waveRemaining": 1,
+      "player": {
+        "x": 8.94,
+        "z": 8.1,
+        "hp": 79,
+        "weaponId": "pulse"
+      },
+      "score": 2055,
+      "kills": 11,
+      "combo": 3,
+      "activeEnemies": 1,
+      "pendingSpawns": 0,
+      "pickups": 1
+    },
+    {
+      "step": "combat_step_600",
+      "tick": 1724,
+      "elapsedSec": 28.73,
+      "phase": "playing",
+      "wave": 2,
+      "waveRemaining": 1,
+      "player": {
+        "x": 5.74,
+        "z": 7.66,
+        "hp": 79,
+        "weaponId": "pulse"
+      },
+      "score": 2055,
+      "kills": 11,
+      "combo": 3,
+      "activeEnemies": 1,
+      "pendingSpawns": 0,
+      "pickups": 1
+    },
+    {
+      "step": "combat_step_625",
+      "tick": 1786,
+      "elapsedSec": 29.77,
+      "phase": "playing",
+      "wave": 2,
+      "waveRemaining": 0,
+      "player": {
+        "x": 10.77,
+        "z": 7.2,
+        "hp": 79,
+        "weaponId": "pulse"
+      },
+      "score": 2370,
+      "kills": 12,
+      "combo": 4,
+      "activeEnemies": 0,
+      "pendingSpawns": 0,
+      "pickups": 2
+    },
+    {
+      "step": "combat_step_650",
+      "tick": 1848,
+      "elapsedSec": 30.8,
+      "phase": "playing",
+      "wave": 2,
+      "waveRemaining": 0,
+      "player": {
+        "x": 6.18,
+        "z": 0.5,
+        "hp": 100,
+        "weaponId": "pulse"
+      },
+      "score": 2370,
+      "kills": 12,
+      "combo": 4,
+      "activeEnemies": 0,
+      "pendingSpawns": 0,
+      "pickups": 1
+    },
+    {
+      "step": "wave3_start",
+      "tick": 1851,
+      "elapsedSec": 30.85,
+      "phase": "playing",
+      "wave": 3,
+      "waveRemaining": 10,
+      "player": {
+        "x": 5.72,
+        "z": 0.5,
+        "hp": 100,
+        "weaponId": "pulse"
+      },
+      "score": 2370,
+      "kills": 12,
+      "combo": 4,
+      "activeEnemies": 4,
+      "pendingSpawns": 6,
+      "pickups": 1
+    },
+    {
+      "step": "combat_step_675",
+      "tick": 1910,
+      "elapsedSec": 31.83,
+      "phase": "playing",
+      "wave": 3,
+      "waveRemaining": 10,
+      "player": {
+        "x": 0.3,
+        "z": -6.3,
+        "hp": 100,
+        "weaponId": "pulse"
+      },
+      "score": 2370,
+      "kills": 12,
+      "combo": 4,
+      "activeEnemies": 4,
+      "pendingSpawns": 6,
+      "pickups": 1
+    },
+    {
+      "step": "combat_step_700",
+      "tick": 1971,
+      "elapsedSec": 32.85,
+      "phase": "playing",
+      "wave": 3,
+      "waveRemaining": 9,
+      "player": {
+        "x": 4.04,
+        "z": 2.24,
+        "hp": 100,
+        "weaponId": "pulse"
+      },
+      "score": 2570,
+      "kills": 13,
+      "combo": 5,
+      "activeEnemies": 3,
+      "pendingSpawns": 6,
+      "pickups": 1
+    },
+    {
+      "step": "combat_step_725",
+      "tick": 2033,
+      "elapsedSec": 33.88,
+      "phase": "playing",
+      "wave": 3,
+      "waveRemaining": 8,
+      "player": {
+        "x": 1.44,
+        "z": -1.23,
+        "hp": 100,
+        "weaponId": "pulse"
+      },
+      "score": 2795,
+      "kills": 14,
+      "combo": 6,
+      "activeEnemies": 2,
+      "pendingSpawns": 6,
+      "pickups": 1
+    },
+    {
+      "step": "combat_step_750",
+      "tick": 2094,
+      "elapsedSec": 34.9,
+      "phase": "playing",
+      "wave": 3,
+      "waveRemaining": 6,
+      "player": {
+        "x": 6.97,
+        "z": -0.73,
+        "hp": 72,
+        "weaponId": "pulse"
+      },
+      "score": 3740,
+      "kills": 16,
+      "combo": 8,
+      "activeEnemies": 0,
+      "pendingSpawns": 6,
+      "pickups": 1
+    },
+    {
+      "step": "combat_step_775",
+      "tick": 2155,
+      "elapsedSec": 35.92,
+      "phase": "playing",
+      "wave": 3,
+      "waveRemaining": 6,
+      "player": {
+        "x": 0.31,
+        "z": -0.51,
+        "hp": 97,
+        "weaponId": "pulse"
+      },
+      "score": 3740,
+      "kills": 16,
+      "combo": 8,
+      "activeEnemies": 0,
+      "pendingSpawns": 6,
+      "pickups": 0
+    },
+    {
+      "step": "combat_step_800",
+      "tick": 2218,
+      "elapsedSec": 36.97,
+      "phase": "playing",
+      "wave": 3,
+      "waveRemaining": 6,
+      "player": {
+        "x": 0.31,
+        "z": -0.51,
+        "hp": 97,
+        "weaponId": "pulse"
+      },
+      "score": 3740,
+      "kills": 16,
+      "combo": 8,
+      "activeEnemies": 0,
+      "pendingSpawns": 6,
+      "pickups": 0
+    },
+    {
+      "step": "combat_step_825",
+      "tick": 2280,
+      "elapsedSec": 38,
+      "phase": "playing",
+      "wave": 3,
+      "waveRemaining": 6,
+      "player": {
+        "x": 0.31,
+        "z": -0.51,
+        "hp": 97,
+        "weaponId": "pulse"
+      },
+      "score": 3740,
+      "kills": 16,
+      "combo": 8,
+      "activeEnemies": 0,
+      "pendingSpawns": 6,
+      "pickups": 0
+    },
+    {
+      "step": "combat_step_850",
+      "tick": 2339,
+      "elapsedSec": 38.98,
+      "phase": "playing",
+      "wave": 3,
+      "waveRemaining": 6,
+      "player": {
+        "x": 0.31,
+        "z": -0.51,
+        "hp": 97,
+        "weaponId": "pulse"
+      },
+      "score": 3740,
+      "kills": 16,
+      "combo": 8,
+      "activeEnemies": 0,
+      "pendingSpawns": 6,
+      "pickups": 0
+    },
+    {
+      "step": "combat_step_875",
+      "tick": 2402,
+      "elapsedSec": 40.03,
+      "phase": "playing",
+      "wave": 3,
+      "waveRemaining": 6,
+      "player": {
+        "x": -0.88,
+        "z": 5.45,
+        "hp": 97,
+        "weaponId": "rail"
+      },
+      "score": 3740,
+      "kills": 16,
+      "combo": 0,
+      "activeEnemies": 3,
+      "pendingSpawns": 3,
+      "pickups": 0
+    },
+    {
+      "step": "combat_step_900",
+      "tick": 2462,
+      "elapsedSec": 41.03,
+      "phase": "playing",
+      "wave": 3,
+      "waveRemaining": 6,
+      "player": {
+        "x": -0.01,
+        "z": 7.84,
+        "hp": 97,
+        "weaponId": "rail"
+      },
+      "score": 3740,
+      "kills": 16,
+      "combo": 0,
+      "activeEnemies": 3,
+      "pendingSpawns": 3,
+      "pickups": 0
+    },
+    {
+      "step": "combat_step_925",
+      "tick": 2524,
+      "elapsedSec": 42.07,
+      "phase": "playing",
+      "wave": 3,
+      "waveRemaining": 5,
+      "player": {
+        "x": 2.65,
+        "z": 13.31,
+        "hp": 97,
+        "weaponId": "rail"
+      },
+      "score": 3840,
+      "kills": 17,
+      "combo": 1,
+      "activeEnemies": 2,
+      "pendingSpawns": 3,
+      "pickups": 0
+    },
+    {
+      "step": "combat_step_950",
+      "tick": 2585,
+      "elapsedSec": 43.08,
+      "phase": "playing",
+      "wave": 3,
+      "waveRemaining": 5,
+      "player": {
+        "x": 9.67,
+        "z": 13.09,
+        "hp": 97,
+        "weaponId": "scatter"
+      },
+      "score": 3840,
+      "kills": 17,
+      "combo": 1,
+      "activeEnemies": 5,
+      "pendingSpawns": 0,
+      "pickups": 0
+    },
+    {
+      "step": "combat_step_975",
+      "tick": 2646,
+      "elapsedSec": 44.1,
+      "phase": "playing",
+      "wave": 3,
+      "waveRemaining": 4,
+      "player": {
+        "x": 14.3,
+        "z": 14.5,
+        "hp": 97,
+        "weaponId": "rail"
+      },
+      "score": 3965,
+      "kills": 18,
+      "combo": 2,
+      "activeEnemies": 4,
+      "pendingSpawns": 0,
+      "pickups": 1
+    },
+    {
+      "step": "combat_step_1000",
+      "tick": 2711,
+      "elapsedSec": 45.18,
+      "phase": "playing",
+      "wave": 3,
+      "waveRemaining": 4,
+      "player": {
+        "x": 17.91,
+        "z": 9.34,
+        "hp": 67,
+        "weaponId": "scatter"
+      },
+      "score": 3965,
+      "kills": 18,
+      "combo": 2,
+      "activeEnemies": 4,
+      "pendingSpawns": 0,
+      "pickups": 1
+    },
+    {
+      "step": "combat_step_1025",
+      "tick": 2773,
+      "elapsedSec": 46.22,
+      "phase": "playing",
+      "wave": 3,
+      "waveRemaining": 4,
+      "player": {
+        "x": 11.97,
+        "z": 4.44,
+        "hp": 33,
+        "weaponId": "scatter"
+      },
+      "score": 3965,
+      "kills": 18,
+      "combo": 2,
+      "activeEnemies": 4,
+      "pendingSpawns": 0,
+      "pickups": 1
+    },
+    {
+      "step": "combat_step_1050",
+      "tick": 2833,
+      "elapsedSec": 47.22,
+      "phase": "playing",
+      "wave": 3,
+      "waveRemaining": 3,
+      "player": {
+        "x": 3.14,
+        "z": -0.76,
+        "hp": 33,
+        "weaponId": "rail"
+      },
+      "score": 4115,
+      "kills": 19,
+      "combo": 3,
+      "activeEnemies": 3,
+      "pendingSpawns": 0,
+      "pickups": 1
+    },
+    {
+      "step": "combat_step_1075",
+      "tick": 2896,
+      "elapsedSec": 48.27,
+      "phase": "playing",
+      "wave": 3,
+      "waveRemaining": 3,
+      "player": {
+        "x": -0.44,
+        "z": -3.47,
+        "hp": 33,
+        "weaponId": "pulse"
+      },
+      "score": 4115,
+      "kills": 19,
+      "combo": 3,
+      "activeEnemies": 3,
+      "pendingSpawns": 0,
+      "pickups": 1
+    },
+    {
+      "step": "combat_step_1100",
+      "tick": 2958,
+      "elapsedSec": 49.3,
+      "phase": "playing",
+      "wave": 3,
+      "waveRemaining": 3,
+      "player": {
+        "x": -5.7,
+        "z": -8.08,
+        "hp": 17,
+        "weaponId": "pulse"
+      },
+      "score": 4115,
+      "kills": 19,
+      "combo": 3,
+      "activeEnemies": 3,
+      "pendingSpawns": 0,
+      "pickups": 1
+    },
+    {
+      "step": "combat_step_1125",
+      "tick": 3021,
+      "elapsedSec": 50.35,
+      "phase": "playing",
+      "wave": 3,
+      "waveRemaining": 2,
+      "player": {
+        "x": -8.85,
+        "z": -8.23,
+        "hp": 17,
+        "weaponId": "pulse"
+      },
+      "score": 4675,
+      "kills": 20,
+      "combo": 4,
+      "activeEnemies": 2,
+      "pendingSpawns": 0,
+      "pickups": 2
+    },
+    {
+      "step": "victory_run_end_victory",
+      "tick": 3076,
+      "elapsedSec": 51.27,
+      "phase": "victory",
+      "wave": 3,
+      "waveRemaining": 0,
+      "player": {
+        "x": -5.51,
+        "z": -5.51,
+        "hp": 17,
+        "weaponId": "pulse"
+      },
+      "score": 5755,
+      "kills": 22,
+      "combo": 6,
+      "activeEnemies": 0,
+      "pendingSpawns": 0,
+      "pickups": 4
+    },
+    {
+      "step": "after_victory_restart",
+      "tick": 11,
+      "elapsedSec": 0.18,
+      "phase": "playing",
+      "wave": 1,
+      "waveRemaining": 5,
+      "player": {
+        "x": 0,
+        "z": 0,
+        "hp": 100,
+        "weaponId": "pulse"
+      },
+      "score": 0,
+      "kills": 0,
+      "combo": 0,
+      "activeEnemies": 3,
+      "pendingSpawns": 2,
+      "pickups": 0
+    },
+    {
+      "step": "real_gameover",
+      "tick": 1654,
+      "elapsedSec": 27.57,
+      "phase": "gameover",
+      "wave": 1,
+      "waveRemaining": 2,
+      "player": {
+        "x": 1.74,
+        "z": 10.05,
+        "hp": 0,
+        "weaponId": "pulse"
+      },
+      "score": 325,
+      "kills": 3,
+      "combo": 2,
+      "activeEnemies": 2,
+      "pendingSpawns": 0,
+      "pickups": 0
+    },
+    {
+      "step": "after_gameover_restart",
+      "tick": 6,
+      "elapsedSec": 0.1,
+      "phase": "playing",
+      "wave": 1,
+      "waveRemaining": 5,
+      "player": {
+        "x": 0,
+        "z": 0,
+        "hp": 100,
+        "weaponId": "pulse"
+      },
+      "score": 0,
+      "kills": 0,
+      "combo": 0,
+      "activeEnemies": 3,
+      "pendingSpawns": 2,
+      "pickups": 0
+    }
+  ],
+  "finalSnapshot": {
+    "phase": "playing",
+    "tick": 6,
+    "elapsedSec": 0.1,
+    "wave": 1,
+    "maxWaves": 3,
+    "waveLabel": "第 1 波：侦察先遣",
+    "waveBannerTimer": 2.1,
+    "waveRemaining": 5,
+    "pendingSpawns": 2,
+    "score": 0,
+    "kills": 0,
+    "combo": 0,
+    "comboMultiplier": 1,
+    "comboTimer": 0,
+    "maxCombo": 0,
+    "player": {
+      "x": 0,
+      "z": 0,
+      "hp": 100,
+      "maxHp": 100,
+      "aimAngle": 1.571,
+      "weaponId": "pulse",
+      "dashCooldown": 0,
+      "dashActive": false,
+      "invulnerable": false
+    },
+    "enemies": [
+      {
+        "id": 1,
+        "type": "chaser",
+        "x": -15.52,
+        "z": -9.7,
+        "hp": 60,
+        "maxHp": 60,
+        "shield": 0,
+        "maxShield": 0
+      },
+      {
+        "id": 2,
+        "type": "chaser",
+        "x": 15.52,
+        "z": -9.7,
+        "hp": 60,
+        "maxHp": 60,
+        "shield": 0,
+        "maxShield": 0
+      },
+      {
+        "id": 3,
+        "type": "turret",
+        "x": -0.26,
+        "z": -11.5,
+        "hp": 105,
+        "maxHp": 105,
+        "shield": 0,
+        "maxShield": 0
+      }
+    ],
+    "spawnTelegraphs": [],
+    "pickups": [],
+    "bullets": {
+      "playerCount": 0,
+      "enemyCount": 0,
+      "beamCount": 0
+    },
+    "enemyBullets": [],
+    "renderer": {
+      "engine": "playcanvas",
+      "canvasWidth": 1280,
+      "canvasHeight": 720,
+      "entityCount": 52,
+      "peakEntityCount": 96,
+      "dpr": 1,
+      "preserveDrawingBuffer": true,
+      "avgFps": 20,
+      "minFps": 12,
+      "p95FrameMs": 66.7,
+      "sampleFrames": 240
+    }
+  },
+  "screenshots": [
+    "screenshots/01_title.png",
+    "screenshots/02_combat_pulse.png",
+    "screenshots/03_rail_dash.png",
+    "screenshots/04_wave2_elite.png",
+    "screenshots/05_victory_result.png",
+    "screenshots/06_gameover_result.png",
+    "screenshots/07_pause_overlay.png"
+  ]
+}

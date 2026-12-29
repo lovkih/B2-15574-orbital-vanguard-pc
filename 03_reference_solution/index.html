@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23060a13'/%3E%3Cpolygon points='16,5 26,25 16,20 6,25' fill='%2338bdf8'/%3E%3C/svg%3E" />
+    <title>Orbital Vanguard — PlayCanvas 3D 俯视角射击</title>
+  </head>
+  <body>
+    <canvas id="application-canvas" aria-label="Orbital Vanguard 3D 竞技场画布"></canvas>
+    <div id="hit-vignette" aria-hidden="true"></div>
+    <div id="enemy-bars-layer" aria-hidden="true"></div>
+
+    <!-- Loading & Fallback Overlay -->
+    <div id="loading-overlay" class="overlay" role="status" aria-live="polite">
+      <div class="modal modal-compact">
+        <div class="badge">INITIALIZING ENGINE</div>
+        <h2>正在加载 PlayCanvas 3D 甲板…</h2>
+        <p id="loading-status" class="lead">正在初始化 WebGL 渲染器与程序化模型，请稍候。</p>
+      </div>
+    </div>
+
+    <!-- Playing HUD -->
+    <div id="hud" class="hud hidden">
+      <div id="hud-top-left" class="hud-top-left panel">
+        <div class="bar-group">
+          <div class="bar-label">
+            <span>机甲护甲 HP</span>
+            <span id="hp-text">100 / 100</span>
+          </div>
+          <div class="bar-track">
+            <div id="hp-fill" class="bar-fill hp-fill" style="width: 100%"></div>
+          </div>
+        </div>
+        <div class="bar-group">
+          <div class="bar-label">
+            <span>推进冲刺 [Space]</span>
+            <span id="dash-text">就绪 READY</span>
+          </div>
+          <div class="bar-track">
+            <div id="dash-fill" class="bar-fill dash-fill" style="width: 100%"></div>
+          </div>
+        </div>
+      </div>
+
+      <div id="hud-top-center" class="hud-top-center panel">
+        <div id="wave-text" class="wave-title">WAVE 1 / 3</div>
+        <div class="wave-sub">
+          <span>残敌：<strong id="enemies-text">5</strong></span>
+          <span class="sep">|</span>
+          <span>连击：<strong id="combo-text">1.00x</strong></span>
+        </div>
+        <div class="combo-track">
+          <div id="combo-fill" class="combo-fill" style="width: 0%"></div>
+        </div>
+      </div>
+
+      <div id="hud-top-right" class="hud-top-right panel">
+        <div class="score-label">得分 SCORE</div>
+        <div id="score-text" class="score-value">0</div>
+        <div class="right-actions">
+          <button id="pause-btn" class="mini-btn" type="button" aria-label="暂停或继续游戏">暂停 [P]</button>
+          <button id="mute-btn" class="mini-btn" type="button" aria-label="切换音效静音">音效: 开</button>
+        </div>
+      </div>
+
+      <div id="wave-banner" class="wave-banner hidden" role="status" aria-live="polite">第 1 波：侦察先遣</div>
+
+      <div id="weapon-dock" class="weapon-dock" role="group" aria-label="武器切换栏">
+        <button class="weapon-slot active" data-weapon="pulse" type="button" aria-label="切换至 1 号武器：脉冲步枪">
+          <span class="slot-key">1</span>
+          <span class="slot-name">脉冲步枪</span>
+          <span class="slot-meta">稳定连射 · 22伤</span>
+        </button>
+        <button class="weapon-slot" data-weapon="scatter" type="button" aria-label="切换至 2 号武器：散弹冲击炮">
+          <span class="slot-key">2</span>
+          <span class="slot-name">散弹冲击炮</span>
+          <span class="slot-meta">5发击退 · 70伤</span>
+        </button>
+        <button class="weapon-slot" data-weapon="rail" type="button" aria-label="切换至 3 号武器：穿透激光炮">
+          <span class="slot-key">3</span>
+          <span class="slot-name">穿透激光炮</span>
+          <span class="slot-meta">全线穿透 · 破盾</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Title Overlay -->
+    <div id="title-overlay" class="overlay hidden">
+      <div class="modal">
+        <div class="badge">PLAYCANVAS 3D TOP-DOWN SHOOTER</div>
+        <h1>ORBITAL VANGUARD<br /><span class="subtitle">轨道先锋</span></h1>
+        <p class="lead">
+          驾驶轨道机甲守卫 44×32 空间站甲板，灵活切换三类武器与推进冲刺无敌帧，击溃全部 3 波（22 敌）分批增援军团。
+        </p>
+        <div class="controls-grid">
+          <div><strong>WASD / 方向键</strong>：移动</div>
+          <div><strong>鼠标 / Q·E / J·Enter</strong>：瞄准与射击</div>
+          <div><strong>Space / Shift</strong>：推进冲刺（无敌帧）</div>
+          <div><strong>1·2·3 / P·Esc</strong>：切武器 / 暂停</div>
+        </div>
+        <button id="start-btn" class="primary-btn" type="button" aria-label="开始任务">开始任务 START MISSION</button>
+      </div>
+    </div>
+
+    <!-- Pause Overlay -->
+    <div id="pause-overlay" class="overlay hidden">
+      <div class="modal modal-compact">
+        <div class="badge">SYSTEM PAUSED</div>
+        <h2>战斗已暂停</h2>
+        <p class="lead">按 <strong>P</strong> / <strong>Esc</strong> 或点击下方按钮继续任务。</p>
+        <div class="modal-actions">
+          <button id="resume-btn" class="primary-btn" type="button" aria-label="继续战斗">继续战斗 RESUME [P]</button>
+          <button id="pause-restart-btn" class="secondary-btn" type="button" aria-label="重新开始本局">重新开始 RESTART [R]</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Result Overlay (Victory / GameOver) -->
+    <div id="result-overlay" class="overlay hidden">
+      <div class="modal">
+        <div id="result-badge" class="badge">MISSION COMPLETE</div>
+        <h2 id="result-title">任务完成 · 全波次肃清</h2>
+        <div class="stats-grid">
+          <div class="stat-box">
+            <span class="stat-label">最终得分</span>
+            <strong id="final-score">0</strong>
+          </div>
+          <div class="stat-box">
+            <span class="stat-label">总击杀</span>
+            <strong id="final-kills">0</strong>
+          </div>
+          <div class="stat-box">
+            <span class="stat-label">最高连击</span>
+            <strong id="final-combo">0</strong>
+          </div>
+          <div class="stat-box">
+            <span class="stat-label">战斗耗时</span>
+            <strong id="final-time">0.0s</strong>
+          </div>
+        </div>
+        <button id="restart-btn" class="primary-btn" type="button" aria-label="再来一局">再来一局 PLAY AGAIN [R]</button>
+      </div>
+    </div>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

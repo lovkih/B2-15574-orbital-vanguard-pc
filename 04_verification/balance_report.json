@@ -1,0 +1,460 @@
+{
+  "ok": true,
+  "timestamp": "2026-12-29T01:12:40.966Z",
+  "node": "v26.14.0",
+  "seeds": [
+    202601,
+    202602,
+    202603,
+    202604,
+    202605,
+    202606,
+    202607,
+    202608,
+    202609,
+    202610,
+    202611,
+    202612,
+    202613,
+    202614,
+    202615,
+    202616,
+    202617,
+    202618,
+    202619,
+    202620
+  ],
+  "targetChecks": {
+    "seedsAtLeast20": true,
+    "skilledWinRateIn70to90": true,
+    "skilledDurationIn45to70": true,
+    "noWave1InstantDeaths": true,
+    "weakStrategiesClearlyWeaker": true
+  },
+  "skilledStrategy": {
+    "name": "skilled_kiter",
+    "description": "Legal input only: predictive bullet dodge + kiting + pickup seek + weapon switching + reactive dash",
+    "summary": {
+      "totalRuns": 20,
+      "wins": 15,
+      "losses": 5,
+      "winRatePct": 75,
+      "avgDurationSec": 46.2,
+      "medianDurationSec": 46.7,
+      "minDurationSec": 41.7,
+      "maxDurationSec": 49.9,
+      "winAvgDurationSec": 47,
+      "winMedianDurationSec": 47,
+      "winHpDistribution": {
+        "min": 17,
+        "median": 79,
+        "avg": 71.3,
+        "max": 100
+      },
+      "avgScore": 5088,
+      "lossDeathWaves": {
+        "wave_3": 5
+      }
+    },
+    "runs": [
+      {
+        "seed": 202601,
+        "phase": "victory",
+        "wave": 3,
+        "deathWave": null,
+        "kills": 22,
+        "score": 5165,
+        "remainingHp": 70,
+        "pickupsCollected": 0,
+        "dashesUsed": 5,
+        "weaponsUsed": [
+          "pulse",
+          "rail",
+          "scatter"
+        ],
+        "durationSec": 46.8
+      },
+      {
+        "seed": 202602,
+        "phase": "gameover",
+        "wave": 3,
+        "deathWave": 3,
+        "kills": 19,
+        "score": 4000,
+        "remainingHp": 0,
+        "pickupsCollected": 0,
+        "dashesUsed": 6,
+        "weaponsUsed": [
+          "pulse",
+          "rail"
+        ],
+        "durationSec": 42.8
+      },
+      {
+        "seed": 202603,
+        "phase": "gameover",
+        "wave": 3,
+        "deathWave": 3,
+        "kills": 19,
+        "score": 3990,
+        "remainingHp": 0,
+        "pickupsCollected": 0,
+        "dashesUsed": 7,
+        "weaponsUsed": [
+          "pulse",
+          "rail"
+        ],
+        "durationSec": 45.8
+      },
+      {
+        "seed": 202604,
+        "phase": "victory",
+        "wave": 3,
+        "deathWave": null,
+        "kills": 22,
+        "score": 5645,
+        "remainingHp": 63,
+        "pickupsCollected": 2,
+        "dashesUsed": 7,
+        "weaponsUsed": [
+          "pulse",
+          "rail"
+        ],
+        "durationSec": 46.7
+      },
+      {
+        "seed": 202605,
+        "phase": "victory",
+        "wave": 3,
+        "deathWave": null,
+        "kills": 22,
+        "score": 5635,
+        "remainingHp": 68,
+        "pickupsCollected": 2,
+        "dashesUsed": 9,
+        "weaponsUsed": [
+          "pulse",
+          "rail"
+        ],
+        "durationSec": 47.2
+      },
+      {
+        "seed": 202606,
+        "phase": "victory",
+        "wave": 3,
+        "deathWave": null,
+        "kills": 22,
+        "score": 5550,
+        "remainingHp": 100,
+        "pickupsCollected": 1,
+        "dashesUsed": 6,
+        "weaponsUsed": [
+          "pulse",
+          "rail",
+          "scatter"
+        ],
+        "durationSec": 46.6
+      },
+      {
+        "seed": 202607,
+        "phase": "gameover",
+        "wave": 3,
+        "deathWave": 3,
+        "kills": 19,
+        "score": 4040,
+        "remainingHp": 0,
+        "pickupsCollected": 0,
+        "dashesUsed": 5,
+        "weaponsUsed": [
+          "pulse",
+          "rail"
+        ],
+        "durationSec": 44.9
+      },
+      {
+        "seed": 202608,
+        "phase": "gameover",
+        "wave": 3,
+        "deathWave": 3,
+        "kills": 20,
+        "score": 4595,
+        "remainingHp": 0,
+        "pickupsCollected": 2,
+        "dashesUsed": 5,
+        "weaponsUsed": [
+          "pulse",
+          "rail",
+          "scatter"
+        ],
+        "durationSec": 41.7
+      },
+      {
+        "seed": 202609,
+        "phase": "victory",
+        "wave": 3,
+        "deathWave": null,
+        "kills": 22,
+        "score": 5605,
+        "remainingHp": 85,
+        "pickupsCollected": 3,
+        "dashesUsed": 8,
+        "weaponsUsed": [
+          "pulse",
+          "rail",
+          "scatter"
+        ],
+        "durationSec": 49.9
+      },
+      {
+        "seed": 202610,
+        "phase": "victory",
+        "wave": 3,
+        "deathWave": null,
+        "kills": 22,
+        "score": 5550,
+        "remainingHp": 40,
+        "pickupsCollected": 0,
+        "dashesUsed": 6,
+        "weaponsUsed": [
+          "pulse",
+          "rail",
+          "scatter"
+        ],
+        "durationSec": 46.5
+      },
+      {
+        "seed": 202611,
+        "phase": "victory",
+        "wave": 3,
+        "deathWave": null,
+        "kills": 22,
+        "score": 5195,
+        "remainingHp": 93,
+        "pickupsCollected": 1,
+        "dashesUsed": 6,
+        "weaponsUsed": [
+          "pulse",
+          "rail"
+        ],
+        "durationSec": 49.5
+      },
+      {
+        "seed": 202612,
+        "phase": "victory",
+        "wave": 3,
+        "deathWave": null,
+        "kills": 22,
+        "score": 5170,
+        "remainingHp": 83,
+        "pickupsCollected": 3,
+        "dashesUsed": 8,
+        "weaponsUsed": [
+          "pulse",
+          "rail"
+        ],
+        "durationSec": 47
+      },
+      {
+        "seed": 202613,
+        "phase": "victory",
+        "wave": 3,
+        "deathWave": null,
+        "kills": 22,
+        "score": 5145,
+        "remainingHp": 17,
+        "pickupsCollected": 1,
+        "dashesUsed": 9,
+        "weaponsUsed": [
+          "pulse",
+          "rail",
+          "scatter"
+        ],
+        "durationSec": 47.7
+      },
+      {
+        "seed": 202614,
+        "phase": "gameover",
+        "wave": 3,
+        "deathWave": 3,
+        "kills": 18,
+        "score": 3330,
+        "remainingHp": 0,
+        "pickupsCollected": 1,
+        "dashesUsed": 6,
+        "weaponsUsed": [
+          "pulse",
+          "rail"
+        ],
+        "durationSec": 43.9
+      },
+      {
+        "seed": 202615,
+        "phase": "victory",
+        "wave": 3,
+        "deathWave": null,
+        "kills": 22,
+        "score": 5565,
+        "remainingHp": 95,
+        "pickupsCollected": 1,
+        "dashesUsed": 7,
+        "weaponsUsed": [
+          "pulse",
+          "rail"
+        ],
+        "durationSec": 47.4
+      },
+      {
+        "seed": 202616,
+        "phase": "victory",
+        "wave": 3,
+        "deathWave": null,
+        "kills": 22,
+        "score": 5545,
+        "remainingHp": 62,
+        "pickupsCollected": 2,
+        "dashesUsed": 8,
+        "weaponsUsed": [
+          "pulse",
+          "rail"
+        ],
+        "durationSec": 49.1
+      },
+      {
+        "seed": 202617,
+        "phase": "victory",
+        "wave": 3,
+        "deathWave": null,
+        "kills": 22,
+        "score": 5215,
+        "remainingHp": 93,
+        "pickupsCollected": 1,
+        "dashesUsed": 9,
+        "weaponsUsed": [
+          "pulse",
+          "rail",
+          "scatter"
+        ],
+        "durationSec": 46.4
+      },
+      {
+        "seed": 202618,
+        "phase": "victory",
+        "wave": 3,
+        "deathWave": null,
+        "kills": 22,
+        "score": 5640,
+        "remainingHp": 79,
+        "pickupsCollected": 1,
+        "dashesUsed": 7,
+        "weaponsUsed": [
+          "pulse",
+          "rail",
+          "scatter"
+        ],
+        "durationSec": 42.2
+      },
+      {
+        "seed": 202619,
+        "phase": "victory",
+        "wave": 3,
+        "deathWave": null,
+        "kills": 22,
+        "score": 5530,
+        "remainingHp": 100,
+        "pickupsCollected": 1,
+        "dashesUsed": 7,
+        "weaponsUsed": [
+          "pulse",
+          "rail"
+        ],
+        "durationSec": 43
+      },
+      {
+        "seed": 202620,
+        "phase": "victory",
+        "wave": 3,
+        "deathWave": null,
+        "kills": 22,
+        "score": 5645,
+        "remainingHp": 22,
+        "pickupsCollected": 0,
+        "dashesUsed": 7,
+        "weaponsUsed": [
+          "pulse",
+          "rail",
+          "scatter"
+        ],
+        "durationSec": 48.9
+      }
+    ]
+  },
+  "weakStrategyBaselines": {
+    "stand_still_pulse": {
+      "totalRuns": 20,
+      "wins": 0,
+      "losses": 20,
+      "winRatePct": 0,
+      "avgDurationSec": 40.7,
+      "medianDurationSec": 40.5,
+      "minDurationSec": 33,
+      "maxDurationSec": 47.3,
+      "winAvgDurationSec": 0,
+      "winMedianDurationSec": 0,
+      "winHpDistribution": {
+        "min": 0,
+        "median": 0,
+        "avg": 0,
+        "max": 0
+      },
+      "avgScore": 3809,
+      "lossDeathWaves": {
+        "wave_3": 20
+      }
+    },
+    "circle_pulse_only": {
+      "totalRuns": 20,
+      "wins": 0,
+      "losses": 20,
+      "winRatePct": 0,
+      "avgDurationSec": 39.7,
+      "medianDurationSec": 39.6,
+      "minDurationSec": 37.8,
+      "maxDurationSec": 42.6,
+      "winAvgDurationSec": 0,
+      "winMedianDurationSec": 0,
+      "winHpDistribution": {
+        "min": 0,
+        "median": 0,
+        "avg": 0,
+        "max": 0
+      },
+      "avgScore": 3979,
+      "lossDeathWaves": {
+        "wave_3": 20
+      }
+    },
+    "scatter_only_no_dash": {
+      "totalRuns": 20,
+      "wins": 0,
+      "losses": 20,
+      "winRatePct": 0,
+      "avgDurationSec": 9.5,
+      "medianDurationSec": 4.5,
+      "minDurationSec": 3.8,
+      "maxDurationSec": 18.9,
+      "winAvgDurationSec": 0,
+      "winMedianDurationSec": 0,
+      "winHpDistribution": {
+        "min": 0,
+        "median": 0,
+        "avg": 0,
+        "max": 0
+      },
+      "avgScore": 464,
+      "lossDeathWaves": {
+        "wave_2": 8,
+        "wave_1": 12
+      }
+    }
+  }
+}

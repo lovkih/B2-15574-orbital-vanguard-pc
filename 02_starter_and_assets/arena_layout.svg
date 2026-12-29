@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 640" width="880" height="640">
+  <defs>
+    <pattern id="deckGrid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e3a5f" stroke-width="1" opacity="0.55" />
+    </pattern>
+  </defs>
+  <rect width="880" height="640" fill="#070c17" />
+  <rect x="40" y="40" width="800" height="560" fill="url(#deckGrid)" stroke="#38bdf8" stroke-width="4" rx="8" />
+  <!-- Sleek hollow tactical center ring -->
+  <circle cx="440" cy="320" r="68" fill="none" stroke="#38bdf8" stroke-width="2" stroke-dasharray="10 6" opacity="0.65" />
+  <circle cx="440" cy="320" r="42" fill="none" stroke="#0ea5e9" stroke-width="1.5" opacity="0.45" />
+  <line x1="358" y1="320" x2="386" y2="320" stroke="#38bdf8" stroke-width="2" opacity="0.6" />
+  <line x1="494" y1="320" x2="522" y2="320" stroke="#38bdf8" stroke-width="2" opacity="0.6" />
+  <line x1="440" y1="238" x2="440" y2="266" stroke="#38bdf8" stroke-width="2" opacity="0.6" />
+  <line x1="440" y1="374" x2="440" y2="402" stroke="#38bdf8" stroke-width="2" opacity="0.6" />
+  <!-- Four symmetric tactical pillars (radius = 1.25u, height = 2.6u) -->
+  <g fill="#1e3a5f" stroke="#38bdf8" stroke-width="2.5">
+    <circle cx="276" cy="215" r="23" />
+    <circle cx="604" cy="215" r="23" />
+    <circle cx="276" cy="425" r="23" />
+    <circle cx="604" cy="425" r="23" />
+  </g>
+  <g fill="#7dd3fc" font-family="sans-serif" font-size="11" text-anchor="middle">
+    <text x="276" y="219">NW (-9,-6)</text>
+    <text x="604" y="219">NE (9,-6)</text>
+    <text x="276" y="429">SW (-9,6)</text>
+    <text x="604" y="429">SE (9,6)</text>
+  </g>
+  <!-- Player spawn -->
+  <circle cx="440" cy="320" r="15" fill="#0ea5e9" stroke="#e0f2fe" stroke-width="2.5" />
+  <text x="440" y="352" fill="#e0f2fe" font-family="sans-serif" font-size="12" text-anchor="middle">Player Spawn (0, 0)</text>
+  <!-- Sample staggered enemy spawn markers -->
+  <g font-family="sans-serif" font-size="11" text-anchor="middle">
+    <polygon points="150,132 162,154 138,154" fill="#f97316" />
+    <polygon points="730,132 742,154 718,154" fill="#f97316" />
+    <polygon points="150,486 162,508 138,508" fill="#f97316" />
+    <polygon points="730,486 742,508 718,508" fill="#f97316" />
+    <rect x="428" y="106" width="24" height="24" rx="4" fill="#ec4899" />
+    <circle cx="440" cy="180" r="18" fill="#eab308" stroke="#fef08a" stroke-width="3" />
+    <text x="440" y="96" fill="#f9a8d4">Turret (0, -11.5)</text>
+    <text x="440" y="216" fill="#fde047">Wave 2 Shield Elite (0, -8.0)</text>
+  </g>
+  <!-- Title & scale -->
+  <text x="440" y="26" fill="#e2e8f0" font-family="sans-serif" font-size="15" font-weight="bold" text-anchor="middle">
+    Orbital Vanguard Arena Deck — 44 × 32 World Units (4 Pillars r=1.25, Staggered Reinforcements)
+  </text>
+  <text x="440" y="624" fill="#94a3b8" font-family="sans-serif" font-size="12" text-anchor="middle">
+    x ∈ [-22, 22] · z ∈ [-16, 16] · Orange: Chaser | Magenta: Turret | Gold: Shield Elite | Cyan: Player
+  </text>
+</svg>

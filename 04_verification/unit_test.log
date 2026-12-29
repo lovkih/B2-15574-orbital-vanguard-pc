@@ -1,0 +1,21 @@
+# Orbital Vanguard — Sanitized Unit Test Log (Rev 1.2)
+# Command: cd 03_reference_solution && npm run typecheck && npm test
+# Node: v26.14.0
+
+=== [1/2] npm run typecheck ===
+> orbital-vanguard-reference@1.0.0 typecheck
+> tsc --noEmit
+
+=== [2/2] npm test (Vitest 28 deterministic unit tests) ===
+> orbital-vanguard-reference@1.0.0 test
+> vitest run
+
+
+ RUN  v2.1.9 ./03_reference_solution
+
+ ✓ src/sim/__tests__/world.test.ts (28 tests) 39ms
+
+ Test Files  1 passed (1)
+      Tests  28 passed (28)
+   Start at  09:16:34
+   Duration  644ms (transform 69ms, setup 0ms, collect 75ms, tests 39ms, environment 0ms, prepare 132ms)
